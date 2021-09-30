@@ -1,0 +1,1 @@
+![Distribution of BMI vs Health Expenses](D:\Documents\OneDrive\Documents\PROFESSIONAL\Resume_CV_Career\Interviews\Insurify\Coding_Projects\Part_1_images)Welcome to the Analysis_and_ML_Model_Health_Expenses_on_Age_Sex_Smoker_BMI wiki!
